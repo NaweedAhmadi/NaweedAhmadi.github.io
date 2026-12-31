@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Post title | Naweed Ahmadi</title>
+  <meta name="description" content="One sentence on what the reader will learn.">
+  <link rel="canonical" href="https://www.naweed.dev/blog/post-name/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header>
+    <p class="name"><a href="/">Naweed Ahmadi</a></p>
+    <p class="tagline">AI Engineering · Machine Learning · Full-Stack Development</p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/#contact">Contact</a></li>
+        <li><a href="/Naweed_Ahmadi_CV.pdf">CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="single post">
+    <h1>Post title</h1>
+    <p class="when"><time datetime="2027-01-15">January 15, 2027</time></p>
+
+    <p>Start with the problem and what the reader will be able to do by the end.</p>
+
+    <h2>First section</h2>
+    <p>Explain one idea here. Use <code>inline code</code> for names in the text.</p>
+
+    <!-- In code blocks, write &lt; for < and &amp; for & -->
+    <pre><code>def chunk(text, size=500, overlap=50):
+    step = size - overlap
+    return [text[i:i + size] for i in range(0, len(text), step)]</code></pre>
+
+    <p class="note"><strong>Note:</strong> Use this for a warning or a common mistake.</p>
+
+    <h2>Second section</h2>
+    <table>
+      <thead><tr><th>Approach</th><th>Good for</th></tr></thead>
+      <tbody>
+        <tr><td>First option</td><td>When to choose it</td></tr>
+        <tr><td>Second option</td><td>When to choose it</td></tr>
+      </tbody>
+    </table>
+
+    <!-- Put images in the same folder as the post:
+    <figure>
+      <img src="diagram.png" alt="Describe what the image shows">
+      <figcaption>Explain what to notice.</figcaption>
+    </figure>
+    -->
+
+    <p><a href="/blog/">All posts</a></p>
+  </main>
+
+  <footer><span>© 2027 Naweed Ahmadi</span></footer>
+</body>
+</html>

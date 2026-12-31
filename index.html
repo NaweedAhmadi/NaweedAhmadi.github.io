@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Naweed Ahmadi | AI and Machine Learning Engineering</title>
+  <meta name="description" content="Naweed Ahmadi is a software developer in California working on AI and machine learning engineering, and an M.S. Computer Science student at Georgia Tech.">
+  <link rel="canonical" href="https://www.naweed.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.naweed.dev/">
+  <meta property="og:title" content="Naweed Ahmadi">
+  <meta property="og:description" content="AI engineering, machine learning and full-stack development.">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Naweed Ahmadi",
+    "url": "https://www.naweed.dev/",
+    "sameAs": ["https://github.com/NaweedAhmadi", "https://huggingface.co/NaweedAhmadi", "https://www.linkedin.com/in/NaweedAhmadi"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <header>
+    <h1 class="name">Naweed Ahmadi</h1>
+    <p class="tagline">AI Engineering · Machine Learning · Full-Stack Development</p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/" aria-current="page">Home</a></li>
+        <li><a href="#focus">Focus</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="/Naweed_Ahmadi_CV.pdf">CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="columns">
+    <main>
+      <section id="about">
+        <h2>About</h2>
+        <p>I’m a software developer in San Francisco, California. I build web applications for Sacramento City Unified School District, and I’m moving into AI and machine learning engineering.</p>
+        <p>In January 2027 I started the online M.S. in Computer Science at Georgia Tech, specializing in Machine Learning.</p>
+        <p>Since 2009 I’ve built, deployed and supported software for public organizations: a finance ministry, a water utility, USAID, and now a school district.</p>
+      </section>
+
+      <section id="focus">
+        <h2>Focus</h2>
+        <ul class="plain">
+          <li><strong>LLM applications:</strong> retrieval, agents, and the evals that show whether they work.</li>
+          <li><strong>Training models:</strong> building datasets, fine-tuning small models, and training a small language model from scratch.</li>
+          <li><strong>Running them in production:</strong> APIs, PostgreSQL, Docker, Kubernetes, CI/CD and Google Cloud.</li>
+        </ul>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+
+        <h3>AI and machine learning</h3>
+
+        <article class="entry">
+          <h4><a href="https://github.com/NaweedAhmadi/buildwithgemini-it-helpdesk-agent">IT helpdesk agent</a></h4>
+          <p><em>Python, Google ADK, Gemini, Vertex AI Memory Bank, A2A, FastAPI, Cloud Run</em>, August 2026.</p>
+          <p class="summary">An agent that answers common IT questions from a knowledge base, or opens a ticket and sends it to the right support team.</p>
+          <ul class="links">
+            <li><a href="https://github.com/NaweedAhmadi/buildwithgemini-it-helpdesk-agent">Code</a></li>
+            <li><a href="https://github.com/NaweedAhmadi/buildwithgemini-it-helpdesk-agent/blob/HEAD/docs/images/demo.mp4">Demo video</a></li>
+          </ul>
+          <details>
+            <summary>How it works</summary>
+            <p>The agent has three tools: search the knowledge base, create a ticket, and assign it to the network, application or electronics team. Memory Bank carries a user’s preferences and ticket history from one session to the next. A FastAPI service on Cloud Run connects the web dashboard to the agent over the Agent-to-Agent (A2A) protocol.</p>
+            <p>It’s a prototype, built for Google’s Build with Gemini. Tickets are simulated, and the knowledge base search matches keywords. The hosted version ran in a temporary lab project and is now offline.</p>
+          </details>
+        </article>
+
+        <article class="entry">
+          <h4><a href="/demos/neural-network/">One neuron learning a line</a></h4>
+          <p><em>TensorFlow.js, JavaScript</em>, November 2024.</p>
+          <p class="summary">A single-neuron network that trains in your browser while you watch its line move toward the data.</p>
+          <ul class="links">
+            <li><a href="/demos/neural-network/">Try it</a></li>
+            <li><a href="https://github.com/NaweedAhmadi/Simple-TensorFlow-Neural-Network-Visualizer">Original code</a></li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <h4><a href="https://github.com/NaweedAhmadi/AIChatbot">AI chatbot</a></h4>
+          <p><em>Node.js, Express, OpenAI API</em>, November 2024.</p>
+          <p class="summary">A small web chat that sends questions to GPT-4o mini through an Express server.</p>
+          <ul class="links">
+            <li><a href="https://github.com/NaweedAhmadi/AIChatbot">Code</a></li>
+          </ul>
+        </article>
+
+        <!-- Planned projects, hidden for now. Delete this line and the closing one below to show them.
+        <h3>Planned</h3>
+        <p>I haven’t built these yet. Each one will move up the page when there’s something to try, and the models and datasets will go on <a href="https://huggingface.co/NaweedAhmadi">Hugging Face</a>.</p>
+        <ul class="plain">
+          <li><strong>RAG application:</strong> answers questions from a collection of documents.</li>
+          <li><strong>AI agent:</strong> uses tools to finish tasks that take several steps.</li>
+          <li><strong>Fine-tuned model:</strong> a small open model, trained further on a dataset I create.</li>
+          <li><strong>Small language model:</strong> trained from scratch.</li>
+          <li><strong>Vision project:</strong> a model that works with images.</li>
+        </ul>
+        -->
+
+        <h3>Web and business applications</h3>
+
+        <article class="entry">
+          <h4>Odoo inventory management</h4>
+          <p>Sacramento City Unified School District</p>
+          <p><em>Odoo, QWeb, Odoo Studio</em></p>
+          <p class="summary">We adapted Odoo to the way the district’s warehouse works and connected it to CK Market, the district’s food ordering application. I’ve worked on it for about a year and a half.</p>
+          <ul class="links">
+            <li><a href="https://github.com/NaweedAhmadi/Odoo_custom_views">Report templates</a></li>
+          </ul>
+          <details>
+            <summary>What it involved</summary>
+            <ul>
+              <li><strong>Integration:</strong> learning both systems, working out how they could fit together, and building the sync between them.</li>
+              <li><strong>Labels:</strong> building YellowLabels, below, to print the labels the warehouse needs.</li>
+              <li><strong>Reports:</strong> custom worksheets for picking, receiving and loading delivery routes.</li>
+              <li><strong>Rollout:</strong> deploying the system and training the people who use it.</li>
+            </ul>
+          </details>
+        </article>
+
+        <article class="entry">
+          <h4>YellowLabels</h4>
+          <p>Sacramento City Unified School District</p>
+          <p class="summary">Label-printing software built from scratch for the district’s warehouse. It prints license plates, case labels and other labels on an industrial Zebra printer, and cut designing and printing a label from 15 steps to 3.</p>
+          <ul class="links">
+            <li><a href="https://github.com/NaweedAhmadi/zebraPrint">Related code</a></li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <h4>Nutrition Services online ordering</h4>
+          <p>Sacramento City Unified School District</p>
+          <p class="summary">An online ordering system that supports food distribution to more than 80 school sites. I managed the project.</p>
+        </article>
+
+        <article class="entry">
+          <h4>DevMate</h4>
+          <p><em>Node.js, Express, MongoDB, Passport.js</em></p>
+          <p class="summary">A small content management system I wrote by hand for the previous version of this site. I used it to write, edit and publish blog posts, projects and code snippets.</p>
+        </article>
+      </section>
+
+      <section id="experience">
+        <h2>Experience</h2>
+
+        <div class="place">
+          <h3>Sacramento City Unified School District</h3>
+          <div class="role"><h4>Applications Specialist III</h4><span class="when">2021 – Present</span></div>
+          <p>I develop and deploy internal web applications. My largest project has been adapting Odoo to the district’s warehouse operations and connecting it to CK Market. I also built YellowLabels and managed the Nutrition Services ordering project.</p>
+        </div>
+
+        <div class="place">
+          <h3>USAID</h3>
+          <div class="role"><h4>Full-Stack Web Developer</h4><span class="when">2016 – 2020</span></div>
+          <p>Built and managed the websites for the Passage to Prosperity India–Afghanistan Trade and Investment Show, where traders, visitors and investors registered. Designed web portals that gave staff at the USAID/Afghanistan Mission easier access to project resources.</p>
+        </div>
+
+        <div class="place">
+          <h3>Afghanistan Urban Water Supply and Sewerage Corporation</h3>
+          <div class="role"><h4>IT Project Manager</h4><span class="when">2014 – 2016</span></div>
+          <p>Managed and deployed a new billing application. Better payment tracking contributed to a 15% increase in revenue.</p>
+        </div>
+
+        <div class="place">
+          <h3>Ministry of Finance, Afghanistan</h3>
+          <div class="role"><h4>IT Support Specialist</h4><span class="when">2009 – 2014</span></div>
+          <p>Helped deploy FreeBalance, the government’s financial management system, to more than 150 offices as part of a World Bank project. Trained over 1,000 employees to use it.</p>
+        </div>
+
+        <h3>Skills</h3>
+        <ul class="plain">
+          <li><strong>AI:</strong> Google ADK, Gemini, OpenAI API, TensorFlow.js</li>
+          <li><strong>Languages:</strong> JavaScript, Python, SQL, HTML and CSS</li>
+          <li><strong>Web:</strong> React, Node.js, Express, FastAPI</li>
+          <li><strong>Data:</strong> PostgreSQL, MongoDB, MySQL</li>
+          <li><strong>Cloud and tools:</strong> Google Cloud, AWS, Docker, Git, Jest, Cypress</li>
+        </ul>
+      </section>
+
+      <section id="education">
+        <h2>Education</h2>
+
+        <div class="place">
+          <h3>Georgia Institute of Technology</h3>
+          <div class="role"><h4>M.S. Computer Science · Machine Learning</h4><span class="when">Jan 2027 – Present</span></div>
+          <details>
+            <summary>Planned courses</summary>
+            <ul>
+              <li>Robotics: AI Techniques</li>
+              <li>Artificial Intelligence</li>
+              <li>Machine Learning</li>
+              <li>Deep Learning</li>
+              <li>Introduction to Operating Systems</li>
+              <li>Natural Language</li>
+              <li>GPU Hardware and Software</li>
+              <li>Graduate Algorithms</li>
+              <li>Reinforcement Learning</li>
+              <li>Computer Vision</li>
+            </ul>
+          </details>
+        </div>
+
+        <div class="place">
+          <h3>Kardan University</h3>
+          <div class="role"><h4>B.Sc. Computer Science</h4><span class="when">2009 – 2013</span></div>
+          <p>GPA 3.9</p>
+        </div>
+
+        <h3>Certifications I’m preparing for</h3>
+        <ul class="plain">
+          <li>Google Cloud Associate Cloud Engineer</li>
+          <li>Google Cloud Professional Agentic Architect</li>
+          <li>LangChain Certified Agent Engineer</li>
+        </ul>
+
+        <h3>Events</h3>
+        <ul class="plain">
+          <li>Google Cloud Next 2025</li>
+          <li>MongoDB GenAI Hackathon</li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>If you’re working on something related, or have a question about one of these projects, email me at <a href="mailto:naweed-ahmadi@outlook.com">naweed-ahmadi@outlook.com</a>.</p>
+      </section>
+    </main>
+
+    <aside class="side" aria-label="Profile">
+      <section>
+        <h2>Affiliations</h2>
+        <p><a href="https://www.scusd.edu/">Sacramento City Unified School District</a></p>
+        <p>Georgia Institute of Technology<br><a href="https://www.cc.gatech.edu/">College of Computing</a></p>
+      </section>
+      <section>
+        <h2>Location</h2>
+        <p>San Francisco, California</p>
+      </section>
+      <section>
+        <h2>Contact</h2>
+        <p class="email"><a href="mailto:naweed-ahmadi@outlook.com">naweed-ahmadi@outlook.com</a></p>
+      </section>
+      <section>
+        <h2>Links</h2>
+        <ul>
+          <li><a href="/Naweed_Ahmadi_CV.pdf">Curriculum vitae (PDF)</a></li>
+          <li><a href="https://github.com/NaweedAhmadi">GitHub</a></li>
+          <li><a href="https://huggingface.co/NaweedAhmadi">Hugging Face</a></li>
+          <li><a href="https://www.linkedin.com/in/NaweedAhmadi">LinkedIn</a></li>
+          <li><a href="https://x.com/NaweedWardak">X</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Languages</h2>
+        <p>English, Pashto</p>
+      </section>
+    </aside>
+  </div>
+
+  <footer>
+    <span>© 2027 Naweed Ahmadi</span>
+    <ul>
+      <li><a href="/Naweed_Ahmadi_CV.pdf">CV</a></li>
+      <li><a href="/blog/">Blog</a></li>
+      <li><a href="/demos/neural-network/">Neural network demo</a></li>
+      <li><a href="https://github.com/NaweedAhmadi/NaweedAhmadi.github.io">Source</a></li>
+    </ul>
+  </footer>
+</body>
+</html>

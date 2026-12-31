@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One neuron learning a line | Naweed Ahmadi</title>
+  <meta name="description" content="Watch a single-neuron network learn a straight line in your browser with TensorFlow.js.">
+  <link rel="canonical" href="https://www.naweed.dev/demos/neural-network/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header>
+    <p class="name"><a href="/">Naweed Ahmadi</a></p>
+    <p class="tagline">AI Engineering · Machine Learning · Full-Stack Development</p>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/#projects">Projects</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/#contact">Contact</a></li>
+        <li><a href="/Naweed_Ahmadi_CV.pdf">CV</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="single">
+    <h1>One neuron learning a line</h1>
+    <p>This network has a single neuron, so it can only draw a straight line. It gets six points that follow <em>y = 2x − 1</em>, starts with a random slope, and adjusts its line 250 times to reduce its error.</p>
+
+    <div class="demo">
+      <ul class="key">
+        <li><i></i>Training points</li>
+        <li><i class="k-line"></i>What the network has learned</li>
+        <li><i class="k-guess"></i>Its prediction</li>
+      </ul>
+      <svg id="chart" viewBox="0 0 720 400" role="img" aria-label="Chart of the training points and the network’s line"></svg>
+      <div class="controls">
+        <button id="train" type="button" disabled>Train again</button>
+        <label>Predict for x =
+          <input id="x" type="range" min="-1" max="20" value="15">
+          <output id="xValue" for="x">15</output>
+        </label>
+      </div>
+      <p class="readout" id="status" role="status">Loading TensorFlow.js…</p>
+      <p class="readout" id="prediction"></p>
+    </div>
+
+    <p>All six training points sit between x = −1 and x = 4. Move the slider to the right and any small error in the slope grows with distance. That’s why a model that fits its training data well can still be wrong far away from it.</p>
+    <p>This is an updated version of <a href="https://github.com/NaweedAhmadi/Simple-TensorFlow-Neural-Network-Visualizer">my 2024 project</a>. <a href="/#projects">Back to projects</a></p>
+  </main>
+
+  <footer><span>© 2027 Naweed Ahmadi</span></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js" integrity="sha384-vE8hbVJ4lezako5rlvE7bY0BVzWlFhZncPlckrqNwcUQpVtgbENTgZ8TBbnPjZre" crossorigin="anonymous"></script>
+  <script src="demo.js"></script>
+</body>
+</html>
