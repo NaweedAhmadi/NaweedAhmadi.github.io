@@ -4,34 +4,35 @@
   <meta charset="utf-8">
   <title>Naweed Ahmadi - CV</title>
   <meta name="robots" content="noindex">
-  <link rel="stylesheet" href="../assets/style.css">
   <style>
-    @page { size: letter; margin: 0.45in 0.65in; }
-    body { width: 7.2in; margin: 24px auto; font-size: 9.4pt; line-height: 1.38; }
-    .name { font-size: 20pt; }
-    .meta { margin: 4px 0 0; padding-bottom: 7px; border-bottom: 1px solid var(--rule); font: 8.6pt/1.5 var(--sans); }
-    h2 { margin: 9px 0 4px; padding-bottom: 2px; border-bottom: 1px solid var(--rule); font-size: 11.5pt; line-height: 1.2; color: var(--heading); }
+    @font-face { font-family: "Source Serif 4"; src: url("/assets/fonts/source-serif-4.woff2") format("woff2"); font-weight: 600 700; }
+    @font-face { font-family: "Inter"; src: url("/assets/fonts/inter.woff2") format("woff2"); font-weight: 400 600; }
+    @page { size: letter; margin: 0.5in 0.65in; }
+    * { box-sizing: border-box; }
+    body { width: 7.2in; margin: 24px auto; color: #202124; font: 400 8.9pt/1.45 Inter, Arial, sans-serif; }
+    .name { margin: 0; font: 700 21pt/1.2 "Source Serif 4", Georgia, serif; color: #172B4D; }
+    .meta { margin: 4px 0 0; color: #566273; }
+    h2 { margin: 12px 0 5px; padding-bottom: 2px; border-bottom: 1px solid #C9CFD6; font: 600 12pt/1.25 "Source Serif 4", Georgia, serif; color: #172B4D; }
     p { margin: 0; }
-    a { text-decoration: none; }
-    .job { margin-bottom: 5px; break-inside: avoid; }
+    strong { font-weight: 600; }
+    a { color: #1756A9; text-decoration: none; }
+    .job { margin-bottom: 6px; break-inside: avoid; }
     .job > div { display: flex; justify-content: space-between; gap: 16px; }
-    .job span { flex: none; font: 8.4pt/1.5 var(--sans); color: var(--muted); }
+    .job span { flex: none; color: #566273; }
     @media print { body { width: auto; margin: 0; } }
   </style>
 </head>
 <body>
   <h1 class="name">Naweed Ahmadi</h1>
-  <p class="meta">AI Engineering · Machine Learning · Full-Stack Development · San Francisco, California<br>
+  <p class="meta">Software Engineering · Applied AI · Machine Learning · Sacramento, California<br>
     <a href="mailto:naweed-ahmadi@outlook.com">naweed-ahmadi@outlook.com</a> · <a href="https://www.naweed.dev/">www.naweed.dev</a> · <a href="https://github.com/NaweedAhmadi">github.com/NaweedAhmadi</a> · <a href="https://www.linkedin.com/in/NaweedAhmadi">linkedin.com/in/NaweedAhmadi</a></p>
 
   <h2>Education</h2>
   <div class="job"><div><strong>M.S. in Computer Science, Machine Learning specialization</strong><span>Jan 2027 – Present</span></div><p>Georgia Institute of Technology (online)</p></div>
-  <div class="job"><div><strong>B.Sc. in Computer Science, GPA 3.9</strong><span>2009 – 2013</span></div><p>Kardan University</p></div>
+  <div class="job"><div><strong>B.S. in Computer Science, Software Engineering, GPA 3.9</strong><span>2009 – 2013</span></div><p>Kardan University</p></div>
 
-  <h2>AI and machine learning projects</h2>
-  <div class="job"><div><strong><a href="https://github.com/NaweedAhmadi/buildwithgemini-it-helpdesk-agent">IT helpdesk agent</a></strong><span>Aug 2026</span></div><p>Prototype agent that answers IT questions from a knowledge base, or opens a ticket and routes it to one of three support teams. Keeps user preferences and history between sessions with Vertex AI Memory Bank. Built with Python, Google ADK, Gemini, A2A, FastAPI and Cloud Run for Google’s Build with Gemini.</p></div>
-  <div class="job"><div><strong><a href="https://www.naweed.dev/demos/neural-network/">One neuron learning a line</a></strong><span>Nov 2024</span></div><p>Interactive TensorFlow.js demo that trains a single-neuron network in the browser and shows its predictions.</p></div>
-  <div class="job"><div><strong><a href="https://github.com/NaweedAhmadi/AIChatbot">AI chatbot</a></strong><span>Nov 2024</span></div><p>Web chat using the OpenAI API through an Express server.</p></div>
+  <h2>Applied AI project</h2>
+  <div class="job"><div><strong><a href="https://github.com/NaweedAhmadi/buildwithgemini-it-helpdesk-agent">AI-Powered IT Service Desk Agent</a></strong><span>Aug 2026</span></div><p>Prototype agent that answers IT questions from a knowledge base, or opens a ticket and routes it to one of three support teams. Keeps user preferences and history between sessions with Vertex AI Memory Bank. Built with Python, Google ADK, Gemini, A2A, FastAPI and Cloud Run for Google’s Build with Gemini.</p></div>
 
   <h2>Experience</h2>
   <div class="job"><div><strong>Applications Specialist III, Sacramento City Unified School District</strong><span>2021 – Present</span></div><p><strong>Odoo inventory management:</strong> about a year and a half adapting Odoo to warehouse operations with the team. Integrated and synced it with the CK Market ordering application, created custom picking, receiving and route reports, and trained staff.</p><p><strong>YellowLabels:</strong> built label-printing software from scratch for warehouse license plates, cases and other labels. It prints to an industrial Zebra printer and cut label design and printing from 15 steps to 3.</p><p><strong>Online ordering:</strong> managed the project for a system that supports food distribution to more than 80 school sites.</p><p>Node.js, Express, React, MongoDB, REST APIs, Odoo, Heroku.</p></div>
@@ -46,8 +47,11 @@
   <p><strong>Cloud and tools:</strong> Google Cloud, AWS, Docker, Git, Jira, Jest, Cypress, Figma, Postman</p>
   <p><strong>Spoken languages:</strong> English (professional), Pashto (native)</p>
 
-  <h2>Certifications in progress and events</h2>
-  <p>Preparing for Google Cloud Associate Cloud Engineer, Google Cloud Professional Agentic Architect and LangChain Certified Agent Engineer.</p>
-  <p>Attended Google Cloud Next 2025 and the MongoDB GenAI Hackathon.</p>
+  <h2>Certifications</h2>
+  <p><strong>Earned:</strong> Cisco Certified Network Associate (CCNA), CompTIA Network+, CompTIA A+</p>
+  <p><strong>In progress:</strong> Google Cloud Associate Cloud Engineer, Google Cloud Professional Agentic Architect, LangChain Certified Agent Engineer</p>
+
+  <h2>Conferences and hackathons</h2>
+  <p>Google Cloud Next 2025, MongoDB GenAI Hackathon</p>
 </body>
 </html>

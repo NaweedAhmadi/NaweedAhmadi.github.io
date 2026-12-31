@@ -3,62 +3,100 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Post title | Naweed Ahmadi</title>
+  <title>Article title | Naweed Ahmadi</title>
   <meta name="description" content="One sentence on what the reader will learn.">
-  <link rel="canonical" href="https://www.naweed.dev/blog/post-name/">
+  <link rel="canonical" href="https://www.naweed.dev/blog/article-name/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Naweed Ahmadi">
+  <meta property="og:url" content="https://www.naweed.dev/blog/article-name/">
+  <meta property="og:title" content="Article title | Naweed Ahmadi">
+  <meta property="og:description" content="One sentence on what the reader will learn.">
+  <meta property="og:image" content="https://www.naweed.dev/assets/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Naweed Ahmadi. Software Engineering, Applied AI, Machine Learning.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FAFAF9">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/writing.css">
+  <script src="/assets/site.js" type="module"></script>
 </head>
-<body>
-  <header>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
     <p class="name"><a href="/">Naweed Ahmadi</a></p>
-    <p class="tagline">AI Engineering · Machine Learning · Full-Stack Development</p>
-    <nav aria-label="Main">
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/#projects">Projects</a></li>
-        <li><a href="/blog/">Blog</a></li>
-        <li><a href="/#contact">Contact</a></li>
-        <li><a href="/Naweed_Ahmadi_CV.pdf">CV</a></li>
-      </ul>
-    </nav>
+    <p class="tagline">Software Engineering · Applied AI · Machine Learning</p>
   </header>
 
-  <main class="single post">
-    <h1>Post title</h1>
-    <p class="when"><time datetime="2027-01-15">January 15, 2027</time></p>
+  <nav class="site-nav" aria-label="Main">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/#experience">Experience</a></li>
+      <li><a href="/#education">Education</a></li>
+      <li><a href="/blog/" aria-current="true">Writing</a></li>
+      <li class="cv"><a class="button" href="/Naweed_Ahmadi_CV.pdf" download><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#download"></use></svg>Download CV</a></li>
+    </ul>
+  </nav>
 
-    <p>Start with the problem and what the reader will be able to do by the end.</p>
+  <main id="main" class="page article" tabindex="-1">
+    <a class="link" href="/blog/">All writing</a>
+    <h1>Article title</h1>
+    <p class="meta"><time datetime="2027-01-15">January 15, 2027</time></p>
 
-    <h2>First section</h2>
-    <p>Explain one idea here. Use <code>inline code</code> for names in the text.</p>
+    <div class="article-body">
+      <p>Start with the problem and what the reader will be able to do by the end.</p>
 
-    <!-- In code blocks, write &lt; for < and &amp; for & -->
-    <pre><code>def chunk(text, size=500, overlap=50):
+      <h2>First section</h2>
+      <p>Explain one idea here. Use <code>inline code</code> for names in the text.</p>
+
+      <!-- Highlighted code: run  pygmentize -f html -O nowrap example.py  and paste the result inside <code>.
+           Without highlighting, write &lt; for < and &amp; for & -->
+      <pre tabindex="0"><code><span class="k">def</span> <span class="nf">chunk</span>(text, size=<span class="mi">500</span>, overlap=<span class="mi">50</span>):
+    <span class="sd">"""Split text into overlapping pieces."""</span>
     step = size - overlap
-    return [text[i:i + size] for i in range(0, len(text), step)]</code></pre>
+    <span class="k">return</span> [text[i:i + size] <span class="k">for</span> i <span class="ow">in</span> <span class="nb">range</span>(<span class="mi">0</span>, <span class="nb">len</span>(text), step)]</code></pre>
 
-    <p class="note"><strong>Note:</strong> Use this for a warning or a common mistake.</p>
+      <p class="note"><strong>Note:</strong> Use this for a warning or a common mistake.</p>
 
-    <h2>Second section</h2>
-    <table>
-      <thead><tr><th>Approach</th><th>Good for</th></tr></thead>
-      <tbody>
-        <tr><td>First option</td><td>When to choose it</td></tr>
-        <tr><td>Second option</td><td>When to choose it</td></tr>
-      </tbody>
-    </table>
+      <h2>Second section</h2>
+      <div class="table-wrap" role="region" aria-label="Comparison of approaches" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Approach</th><th scope="col">Good for</th></tr></thead>
+          <tbody>
+            <tr><td>First option</td><td>When to choose it</td></tr>
+            <tr><td>Second option</td><td>When to choose it</td></tr>
+          </tbody>
+        </table>
+      </div>
 
-    <!-- Put images in the same folder as the post:
-    <figure>
-      <img src="diagram.png" alt="Describe what the image shows">
-      <figcaption>Explain what to notice.</figcaption>
-    </figure>
-    -->
+      <!-- Put images in the same folder as the article:
+      <figure>
+        <img src="diagram.png" width="1200" height="700" loading="lazy" alt="Describe what the image shows">
+        <figcaption>Explain what to notice.</figcaption>
+      </figure>
+      -->
+    </div>
 
-    <p><a href="/blog/">All posts</a></p>
+    <nav class="article-nav" aria-label="Articles">
+      <a class="link" href="/blog/">All writing</a>
+      <!-- <a class="link" href="/blog/next-article/">Next: Next article title</a> -->
+    </nav>
   </main>
 
-  <footer><span>© 2027 Naweed Ahmadi</span></footer>
+  <footer class="site-footer">
+    <p>© <span id="year">2027</span> Naweed Ahmadi</p>
+    <ul>
+      <li><a href="/Naweed_Ahmadi_CV.pdf" download>Download CV</a></li>
+      <li><a href="/blog/">Writing</a></li>
+      <li><a href="https://github.com/NaweedAhmadi">GitHub</a></li>
+      <li><a href="https://github.com/NaweedAhmadi/NaweedAhmadi.github.io">Site source</a></li>
+      <li><a href="#top">Back to top</a></li>
+    </ul>
+  </footer>
 </body>
 </html>

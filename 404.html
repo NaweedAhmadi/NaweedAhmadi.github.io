@@ -4,18 +4,49 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found | Naweed Ahmadi</title>
+  <meta name="description" content="Page not found.">
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FAFAF9">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/writing.css">
+  <script src="/assets/site.js" type="module"></script>
 </head>
-<body>
-  <header>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
     <p class="name"><a href="/">Naweed Ahmadi</a></p>
-    <p class="tagline">AI Engineering · Machine Learning · Full-Stack Development</p>
+    <p class="tagline">Software Engineering · Applied AI · Machine Learning</p>
   </header>
-  <main class="single">
+
+  <nav class="site-nav" aria-label="Main">
+    <ul>
+      <li><a href="/">Home</a></li>
+      <li><a href="/#projects">Projects</a></li>
+      <li><a href="/#experience">Experience</a></li>
+      <li><a href="/#education">Education</a></li>
+      <li><a href="/blog/">Writing</a></li>
+      <li class="cv"><a class="button" href="/Naweed_Ahmadi_CV.pdf" download><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#download"></use></svg>Download CV</a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="page" tabindex="-1">
     <h1>Page not found</h1>
-    <p>This site was rebuilt, and the old blog posts aren’t here anymore. Everything current is on the <a href="/">home page</a>, and new posts are on the <a href="/blog/">blog</a>.</p>
+    <p class="intro">This page doesn’t exist, or it was part of an earlier version of the site. You can go to the <a href="/">home page</a> or see <a href="/blog/">Writing</a>.</p>
   </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2027</span> Naweed Ahmadi</p>
+    <ul>
+      <li><a href="/Naweed_Ahmadi_CV.pdf" download>Download CV</a></li>
+      <li><a href="/blog/">Writing</a></li>
+      <li><a href="https://github.com/NaweedAhmadi">GitHub</a></li>
+      <li><a href="https://github.com/NaweedAhmadi/NaweedAhmadi.github.io">Site source</a></li>
+      <li><a href="#top">Back to top</a></li>
+    </ul>
+  </footer>
 </body>
 </html>
