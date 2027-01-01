@@ -1,40 +1,38 @@
 /* Writing list, articles and the 404 page. */
 
-.page { max-width: 46.25rem; margin: 3rem auto 0; }  /* 740px */
-.page h1 { font: 700 clamp(1.75rem, 1.5rem + 1.2vw, 2.25rem)/1.25 var(--font-serif); color: var(--heading); letter-spacing: -0.01em; }
-.page p { max-width: none; }
+.page { max-width: 46.25rem; margin: 1.75rem auto 0; }  /* 740px */
+.page h1 { font: 700 1.75rem/1.25 var(--font-heading); color: var(--heading); letter-spacing: -0.01em; }
 .page .intro { margin-top: 0.75rem; color: var(--text-secondary); }
-.meta { font: 400 var(--text-meta)/1.65 var(--font-mono); color: var(--text-secondary); }
+.meta { font: 400 var(--font-meta)/1.55 var(--font-mono); color: var(--text-secondary); }
 
-.article-item { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--border); }
-.article-item h2 { font-size: 1.375rem; }
+.article-item { margin-top: calc(var(--project-spacing) / 2); padding-top: calc(var(--project-spacing) / 2 - 1px); border-top: 1px solid var(--border); }
 .article-item h2 a { color: inherit; text-decoration: none; }
 .article-item h2 a:hover { text-decoration: underline; }
-.article-item .meta { margin-top: 0.375rem; }
-.article-item p:not(.meta) { margin-top: 0.75rem; }
+.article-item .meta { margin-top: 0.25rem; }
+.article-item p:not(.meta) { margin-top: 0.625rem; }
 .article-item .link { margin-top: 0.75rem; }
 
 /* Article text */
-.article h1 { margin-top: 1rem; }
+.article h1 { margin-top: 0.75rem; }
 .article h1 + .meta { margin-top: 0.75rem; }
-.article-body { margin-top: 2rem; }
-.article-body > * + * { margin-top: 1.25rem; }
-.article-body h2 { margin-top: 2.75rem; }
-.article-body h3 { margin-top: 2rem; }
-.article-body h2 + *, .article-body h3 + * { margin-top: 0.75rem; }
+.article-body { margin-top: 1.5rem; }
+.article-body > * + * { margin-top: var(--paragraph-spacing); }
+.article-body h2 { margin-top: var(--section-spacing); }
+.article-body h3 { margin-top: var(--project-spacing); }
+.article-body h2 + *, .article-body h3 + * { margin-top: var(--paragraph-spacing); }
 .article-body ul, .article-body ol { padding-left: 1.375rem; }
 .article-body li + li { margin-top: 0.5rem; }
 .article-body img { display: block; max-width: 100%; height: auto; }
-.article-body figcaption { margin-top: 0.5rem; font-size: var(--text-small); color: var(--text-secondary); }
+.article-body figcaption { margin-top: 0.5rem; font-size: var(--font-sidebar); color: var(--text-secondary); }
 .article-body code { font-family: var(--font-mono); font-size: 0.9em; }
 .article-body :not(pre) > code { padding: 0.1em 0.3em; background: var(--subtle-background); }
 .article-body pre { padding: 1rem 1.125rem; overflow-x: auto; border: 1px solid var(--border); background: var(--subtle-background); font-size: 0.9375rem; line-height: 1.6; }
 .note { padding-left: 1.125rem; border-left: 2px solid var(--accent); }
 .table-wrap { overflow-x: auto; }
-.table-wrap table { width: 100%; border-collapse: collapse; font-size: var(--text-nav); line-height: 1.55; }
+.table-wrap table { width: 100%; border-collapse: collapse; font: 400 var(--font-navigation)/1.55 var(--font-ui); }
 .table-wrap th, .table-wrap td { padding: 0.625rem 1.25rem 0.625rem 0; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
 .table-wrap th { font-weight: 600; color: var(--heading); }
-.article-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--border); }
+.article-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--border); }
 
 /* Code colors, using the class names that Pygments writes */
 pre .k, pre .kn, pre .ow { color: var(--accent); }                /* keywords */
@@ -42,5 +40,3 @@ pre .s, pre .s1, pre .s2, pre .sd { color: #2B6142; }              /* strings */
 pre .nf, pre .nc, pre .nb { color: var(--link); }                  /* functions, classes, built-ins */
 pre .mi, pre .mf, pre .kc { color: #7A4B00; }                      /* numbers and constants */
 pre .c, pre .c1 { color: var(--text-secondary); }                  /* comments */
-
-@media (max-width: 37.5rem) { .page { margin-top: 2rem; } }
