@@ -7,7 +7,7 @@ My personal site. Plain HTML, CSS and a small script on GitHub Pages, with no bu
 | Home page | `index.html` |
 | Colors, fonts, header, footer | `assets/css/site.css` |
 | Home page layout | `assets/css/home.css` |
-| Writing list and articles | `blog/index.html`, `assets/css/writing.css` |
+| Blog list and articles | `blog/index.html`, `assets/css/writing.css` |
 | Icons | `assets/icons.svg` |
 | CV | `cv/index.html`, then make the PDF again (below) |
 

@@ -1,4 +1,4 @@
-/* Writing list, articles and the 404 page. */
+/* Blog list, articles and the 404 page. */
 
 .page { max-width: 46.25rem; margin: 1.75rem auto 0; }  /* 740px */
 .page h1 { font: 700 1.75rem/1.25 var(--font-heading); color: var(--heading); letter-spacing: -0.01em; }
