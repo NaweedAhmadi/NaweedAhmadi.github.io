@@ -9,16 +9,17 @@
     @font-face { font-family: "Inter"; src: url("/assets/fonts/inter.woff2") format("woff2"); font-weight: 400 600; }
     @page { size: letter; margin: 0.5in 0.65in; }
     * { box-sizing: border-box; }
-    body { width: 7.2in; margin: 24px auto; color: #202124; font: 400 8.9pt/1.45 Inter, Arial, sans-serif; }
+    body { width: 7.2in; margin: 24px auto; color: #202124; font: 400 8.8pt/1.4 Inter, Arial, sans-serif; }
     .name { margin: 0; font: 700 21pt/1.2 "Source Serif 4", Georgia, serif; color: #172B4D; }
     .meta { margin: 4px 0 0; color: #566273; }
-    h2 { margin: 12px 0 5px; padding-bottom: 2px; border-bottom: 1px solid #C9CFD6; font: 600 12pt/1.25 "Source Serif 4", Georgia, serif; color: #172B4D; }
+    h2 { margin: 10px 0 4px; padding-bottom: 2px; border-bottom: 1px solid #C9CFD6; font: 600 12pt/1.25 "Source Serif 4", Georgia, serif; color: #172B4D; }
     p { margin: 0; }
     strong { font-weight: 600; }
     a { color: #1756A9; text-decoration: none; }
-    .job { margin-bottom: 6px; break-inside: avoid; }
+    .job { margin-bottom: 5px; break-inside: avoid; }
     .job > div { display: flex; justify-content: space-between; gap: 16px; }
     .job span { flex: none; color: #566273; }
+    .tech { color: #566273; }
     @media print { body { width: auto; margin: 0; } }
   </style>
 </head>
@@ -28,30 +29,32 @@
     <a href="mailto:naweed-ahmadi@outlook.com">naweed-ahmadi@outlook.com</a> · <a href="https://www.naweed.dev/">www.naweed.dev</a> · <a href="https://github.com/NaweedAhmadi">github.com/NaweedAhmadi</a> · <a href="https://www.linkedin.com/in/NaweedAhmadi">linkedin.com/in/NaweedAhmadi</a></p>
 
   <h2>Education</h2>
-  <div class="job"><div><strong>M.S. in Computer Science, Machine Learning specialization</strong><span>Jan 2027 – Present</span></div><p>Georgia Institute of Technology (online)</p></div>
-  <div class="job"><div><strong>B.S. in Computer Science, Software Engineering, GPA 3.9</strong><span>2009 – 2013</span></div><p>Kardan University</p></div>
+  <div class="job"><div><strong>M.S. in Computer Science (Machine Learning), Georgia Institute of Technology (online)</strong><span>Jan 2027 – Present</span></div></div>
+  <div class="job"><div><strong>B.S. in Computer Science (Software Engineering), Kardan University, GPA 3.9</strong><span>2009 – 2013</span></div></div>
 
-  <h2>Applied AI project</h2>
-  <div class="job"><div><strong><a href="https://github.com/NaweedAhmadi/buildwithgemini-it-helpdesk-agent">AI-Powered IT Service Desk Agent</a></strong><span>Aug 2026</span></div><p>Prototype agent that answers IT questions from a knowledge base, or opens a ticket and routes it to one of three support teams. Keeps user preferences and history between sessions with Vertex AI Memory Bank. Built with Python, Google ADK, Gemini, A2A, FastAPI and Cloud Run for Google’s Build with Gemini.</p></div>
+  <h2>Projects</h2>
+  <div class="job"><div><strong>CK Market &amp; Odoo Integration, Sacramento City Unified School District</strong><span>2026</span></div><p>Integrated a school nutrition meal planning and ordering platform with Odoo ERP, supporting warehouse operations across 80+ school sites, nine delivery routes, and over 100 daily sales orders. Work included data and order synchronization, barcode operations, lot tracking, custom warehouse reports, user testing, and staff training.</p><p class="tech">Odoo ERP, Python, XML, QWeb, JSON-RPC, APIs, Webhooks</p></div>
+  <div class="job"><div><strong><a href="https://github.com/NaweedAhmadi/buildwithgemini-it-helpdesk-agent">AI Service Desk Agent</a>, Google Build with Gemini</strong><span>2026</span></div><p>Developed an AI agent prototype that retrieves technical information, creates simulated support tickets, and routes requests to the appropriate support team using persistent conversational memory.</p><p class="tech">Python, Gemini, Google ADK, FastAPI, Vertex AI, Cloud Run</p></div>
+  <div class="job"><div><strong>YellowLabels, Sacramento City Unified School District</strong><span>2023</span></div><p>Designed and developed a custom warehouse labeling application that generates license plates, case labels, and inventory labels for industrial Zebra printers. Reduced label creation and printing from 15 steps to 3.</p><p class="tech">Node.js, Express, MongoDB, Passport, Zebra Browser API</p></div>
 
   <h2>Experience</h2>
-  <div class="job"><div><strong>Applications Specialist III, Sacramento City Unified School District</strong><span>2021 – Present</span></div><p><strong>Odoo inventory management:</strong> about a year and a half adapting Odoo to warehouse operations with the team. Integrated and synced it with the CK Market ordering application, created custom picking, receiving and route reports, and trained staff.</p><p><strong>YellowLabels:</strong> built label-printing software from scratch for warehouse license plates, cases and other labels. It prints to an industrial Zebra printer and cut label design and printing from 15 steps to 3.</p><p><strong>Online ordering:</strong> managed the project for a system that supports food distribution to more than 80 school sites.</p><p>Node.js, Express, React, MongoDB, REST APIs, Odoo, Heroku.</p></div>
-  <div class="job"><div><strong>Full-Stack Web Developer, USAID</strong><span>2016 – 2020</span></div><p>Built and managed the websites for the Passage to Prosperity India–Afghanistan Trade and Investment Show, including registration. Designed web portals that improved staff access to project resources at the USAID/Afghanistan Mission.</p></div>
-  <div class="job"><div><strong>IT Project Manager, Afghanistan Urban Water Supply and Sewerage Corporation</strong><span>2014 – 2016</span></div><p>Managed and deployed a major billing application with advanced reporting. Better payment tracking contributed to a 15% increase in revenue.</p></div>
-  <div class="job"><div><strong>IT Support Specialist, Ministry of Finance, Afghanistan</strong><span>2009 – 2014</span></div><p>Helped deploy FreeBalance, the government’s financial management system, to more than 150 offices as part of a World Bank project. Contributed to infrastructure design and trained over 1,000 employees.</p></div>
+  <div class="job"><div><strong>Applications Specialist III, Sacramento City Unified School District</strong><span>2021 – Present</span></div><p>Develop and support internal applications for Nutrition Services, integrate enterprise systems, and automate warehouse and ordering workflows across more than 80 school sites. Coordinate application deployments, reporting, testing, and staff training. Managed the implementation of an online food ordering platform for the school sites.</p></div>
+  <div class="job"><div><strong>Full-Stack Web Developer, U.S. Agency for International Development (USAID)</strong><span>2016 – 2020</span></div><p>Developed web applications, event registration platforms, and internal portals supporting international development initiatives, including the Passage to Prosperity India–Afghanistan Trade and Investment Show.</p></div>
+  <div class="job"><div><strong>IT Project Manager, Afghanistan Urban Water Supply and Sewerage Corporation</strong><span>2014 – 2016</span></div><p>Managed the implementation of a billing application that improved payment tracking and contributed to a 15% increase in revenue.</p></div>
+  <div class="job"><div><strong>IT Support Specialist, Ministry of Finance, Afghanistan</strong><span>2009 – 2014</span></div><p>Supported the deployment of FreeBalance across more than 150 government offices and trained over 1,000 employees as part of a World Bank project.</p></div>
 
   <h2>Skills</h2>
-  <p><strong>AI:</strong> Google ADK, Gemini, OpenAI API, TensorFlow.js</p>
-  <p><strong>Languages:</strong> JavaScript, Python, SQL, HTML and CSS</p>
-  <p><strong>Web and data:</strong> React, Node.js, Express, FastAPI, PostgreSQL, MongoDB, MySQL</p>
-  <p><strong>Cloud and tools:</strong> Google Cloud, AWS, Docker, Git, Jira, Jest, Cypress, Figma, Postman</p>
-  <p><strong>Spoken languages:</strong> English (professional), Pashto (native)</p>
+  <p><strong>Programming:</strong> Python, JavaScript, SQL, HTML, CSS</p>
+  <p><strong>AI and machine learning:</strong> Google ADK, Gemini, OpenAI API, NumPy, Pandas, PyTorch</p>
+  <p><strong>Web and data:</strong> React, Tailwind CSS, EJS, Node.js, Express.js, FastAPI, PostgreSQL, MongoDB, MySQL</p>
+  <p><strong>Enterprise and integration:</strong> Odoo ERP, Odoo Studio, QWeb, REST APIs, JSON-RPC, Webhooks, Google Apps Script</p>
+  <p><strong>Cloud and tools:</strong> Google Cloud, AWS, Docker, Git, CI/CD, Jest, Cypress, Postman, Jira, Figma</p>
+  <p><strong>Networking:</strong> TCP/IP, routing, switching, network troubleshooting</p>
+  <p><strong>Spoken languages:</strong> English (professional), Pashto (native), Persian</p>
 
-  <h2>Certifications</h2>
+  <h2>Certifications and events</h2>
   <p><strong>Earned:</strong> Cisco Certified Network Associate (CCNA), CompTIA Network+, CompTIA A+</p>
   <p><strong>In progress:</strong> Google Cloud Associate Cloud Engineer, Google Cloud Professional Agentic Architect, LangChain Certified Agent Engineer</p>
-
-  <h2>Conferences and hackathons</h2>
-  <p>Google Cloud Next 2025, MongoDB GenAI Hackathon</p>
+  <p><strong>Conferences and hackathons:</strong> Google Cloud Next 2025, MongoDB GenAI Hackathon</p>
 </body>
 </html>
