@@ -23,7 +23,9 @@
 /* Sections */
 main > section + section { margin-top: var(--section-spacing); }
 main > section > h2 { margin-bottom: var(--paragraph-spacing); padding-bottom: 0.375rem; border-bottom: 1px solid var(--border); }
-.bullets { padding-left: 1.125rem; }
+/* --indent is where text starts after a bullet; projects and jobs use the same indent without one */
+.layout { --indent: 1.375rem; }
+.bullets { padding-left: calc(var(--indent) - 0.25rem); }
 .bullets li { padding-left: 0.25rem; }
 .bullets li + li { margin-top: 0.25rem; }
 .bullets ::marker { color: var(--text-secondary); }
@@ -54,6 +56,8 @@ main > section > h2 { margin-bottom: var(--paragraph-spacing); padding-bottom: 0
 .steps i { width: 10px; height: 14px; background: #A9B2BE; }
 .steps.after i { background: var(--accent); }
 
+.project > :not(h3, .project-org) { margin-left: var(--indent); }
+
 /* Expandable details */
 details { margin-top: 0.375rem; }
 summary { display: inline-flex; align-items: center; gap: 0.5rem; list-style: none; cursor: pointer; font: 500 var(--font-navigation)/1.55 var(--font-ui); color: var(--link); }
@@ -63,10 +67,6 @@ details[open] > summary::before { transform: translateY(-2px) rotate(45deg); }
 summary:hover { color: var(--link-hover); text-decoration: underline; }
 .details-body { margin-top: 0.5rem; padding-left: 1.375rem; }
 
-/* Technical interests */
-.interests { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem 1.75rem; }
-.interests p { margin-top: 0.25rem; }
-
 /* Experience and education */
 .record + .record { margin-top: var(--project-spacing); }
 .record-head { display: grid; grid-template-columns: 1fr auto; gap: 0 1.5rem; align-items: baseline; }
@@ -74,6 +74,7 @@ summary:hover { color: var(--link-hover); text-decoration: underline; }
 .record-head p + p { margin-top: 0; }
 .record-head .meta { grid-column: 2; grid-row: 1; }
 .record .bullets { margin-top: 0.5rem; }
+#experience .bullets, .plain { list-style: none; }
 
 /* Skills */
 .skills div { display: grid; grid-template-columns: 12.5rem 1fr; gap: 0 1.5rem; align-items: baseline; padding: 0.4375rem 0; border-bottom: 1px solid var(--border); }
@@ -101,7 +102,7 @@ summary:hover { color: var(--link-hover); text-decoration: underline; }
   .compare .result { max-width: none; }
   .compare dl div { grid-template-columns: 1fr auto; gap: 0.375rem; }
   .steps { grid-column: 1 / -1; }
-  .interests, .two-up { grid-template-columns: 1fr; }
+  .two-up { grid-template-columns: 1fr; }
   .record-head { display: block; }
   .skills div { grid-template-columns: 1fr; }
   .project-links .link, summary { min-height: 2.75rem; }
